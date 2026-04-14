@@ -1,0 +1,37 @@
+{
+  "name": "DataPurchase",
+  "type": "object",
+  "properties": {
+    "buyer_email": {
+      "type": "string",
+      "description": "Email of the buyer"
+    },
+    "profile_id": {
+      "type": "string",
+      "description": "ID of the purchased profile"
+    },
+    "tokens_paid": {
+      "type": "number",
+      "description": "Amount of tokens paid"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "completed"
+      ],
+      "default": "pending",
+      "description": "Purchase status"
+    },
+    "use_case": {
+      "type": "string",
+      "description": "Buyer's use case for the data"
+    }
+  },
+  "required": [
+    "buyer_email",
+    "profile_id",
+    "tokens_paid"
+  ]
+}

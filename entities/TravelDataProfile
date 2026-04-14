@@ -1,0 +1,37 @@
+{
+  "name": "TravelDataProfile",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "Full name of the data provider"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address of the data provider"
+    },
+    "trip_name": {
+      "type": "string",
+      "description": "Name of the travel trip"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Business",
+        "Leisure",
+        "Adventure",
+        "Family"
+      ],
+      "default": "Leisure",
+      "description": "Trip category"
+    },
+    "description": {
+      "type": "string",
+      "description": "Trip description"
+    },
+    "file_urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+ 

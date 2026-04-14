@@ -1,0 +1,37 @@
+{
+  "name": "TransactionRequest",
+  "type": "object",
+  "properties": {
+    "buyer_id": {
+      "type": "string",
+      "description": "Email of the buyer requesting access"
+    },
+    "seller_id": {
+      "type": "string",
+      "description": "Email of the data owner"
+    },
+    "profile_id": {
+      "type": "string",
+      "description": "ID of the profile being purchased"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Amount in ETH"
+    },
+    "token_amount": {
+      "type": "number",
+      "description": "Amount in platform tokens"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "default": "pending",
+      "description": "Transaction status"
+    },
+    "tx_hash": {
+      "type": "string",
+ 
